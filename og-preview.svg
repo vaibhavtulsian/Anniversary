@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Background Gradient (Deep Red / Wine) -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B1A2B"/>
+      <stop offset="100%" stop-color="#5C0D1A"/>
+    </linearGradient>
+
+    <!-- Inner Card Gradient -->
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9E2235"/>
+      <stop offset="100%" stop-color="#731120"/>
+    </linearGradient>
+
+    <!-- Wax Seal Gradient (Warm Oat & Gold) -->
+    <radialGradient id="waxSeal" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="55%" stop-color="#F7F1E4"/>
+      <stop offset="100%" stop-color="#D8CCA8"/>
+    </radialGradient>
+
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Subtle ornamental border pattern in oat/gold -->
+  <rect x="24" y="24" width="1152" height="582" rx="16" fill="none" stroke="#F7F1E4" stroke-width="1.5" stroke-opacity="0.25" stroke-dasharray="8 6"/>
+
+  <!-- Centered Luxury Invitation Card -->
+  <rect x="70" y="60" width="1060" height="510" rx="24" fill="url(#cardBg)" filter="url(#shadow)" stroke="#F7F1E4" stroke-width="1" stroke-opacity="0.35"/>
+  <rect x="86" y="76" width="1028" height="478" rx="18" fill="none" stroke="#E68D47" stroke-width="1" stroke-opacity="0.45"/>
+
+  <!-- Top Monogram -->
+  <text x="600" y="145" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="34" font-weight="700" fill="#F7F1E4" letter-spacing="8">M &amp; S</text>
+  
+  <text x="600" y="180" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#E68D47" letter-spacing="4">25TH SILVER WEDDING ANNIVERSARY · 2002 — 2027</text>
+
+  <!-- Main Title -->
+  <text x="600" y="260" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="64" font-weight="700" fill="#F7F1E4">25 Years of Us</text>
+  
+  <text x="600" y="315" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="38" font-style="italic" fill="#FBE5CE">Manish Tulsian &amp; Suman Tulsian</text>
+
+  <!-- Decorative Divider with Wax Seal Emblem -->
+  <line x1="280" y1="375" x2="520" y2="375" stroke="#F7F1E4" stroke-width="1.5" stroke-opacity="0.4"/>
+  <line x1="680" y1="375" x2="920" y2="375" stroke="#F7F1E4" stroke-width="1.5" stroke-opacity="0.4"/>
+
+  <!-- Wax Seal in Center (Oat / Gold Seal on Red) -->
+  <g transform="translate(600, 375)">
+    <circle cx="0" cy="0" r="42" fill="url(#waxSeal)" stroke="#E68D47" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#8B1A2B" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+    <text x="0" y="9" text-anchor="middle" font-family="'Playfair Display', serif" font-size="28" font-weight="700" fill="#6D111F">25</text>
+    <text x="0" y="24" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" fill="#6D111F" letter-spacing="2">YEARS</text>
+  </g>
+
+  <!-- Event Dates & Cities -->
+  <text x="600" y="465" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#F7F1E4">Sunday 21 &amp; Monday 22 February 2027</text>
+
+  <text x="600" y="500" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="17" font-weight="500" fill="#E9DCBD">
+    Mandawa &amp; Jhunjhunu, Rajasthan · #sumanish
+  </text>
+</svg>
